@@ -5,7 +5,7 @@ murder-mystery game **For Better, For Worse — A Murder Case in Three Envelopes
 places, companies and documents are fictional.
 
 Read [`source-notes.md`](source-notes.md) before using it in a presentation. The answer key
-is in [`solution-notes.md`](solution-notes.md); that file contains spoilers.
+is in [`solution-notes.md`](solution-notes.md); that file contains spoilers
 
 ## Folder map
 
